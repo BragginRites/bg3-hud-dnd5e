@@ -29,30 +29,30 @@
 }
 
 /* Advantage button hover and active states */
-#bg3-hotbar-container .bg3-adv-container> :first-child:hover,
-#bg3-hotbar-container .bg3-adv-container[data-state="advBtn"][data-once="true"]> :first-child {
+#bg3-hotbar-container .bg3-adv-container> [data-key="advBtn"]:hover,
+#bg3-hotbar-container .bg3-adv-container[data-state="advBtn"][data-once="true"]> [data-key="advBtn"] {
     border-color: green;
 }
 
-#bg3-hotbar-container .bg3-adv-container[data-state="advBtn"][data-once="true"]> :first-child {
+#bg3-hotbar-container .bg3-adv-container[data-state="advBtn"][data-once="true"]> [data-key="advBtn"] {
     color: green;
 }
 
-#bg3-hotbar-container .bg3-adv-container[data-state="advBtn"][data-once="false"]> :first-child {
+#bg3-hotbar-container .bg3-adv-container[data-state="advBtn"][data-once="false"]> [data-key="advBtn"] {
     background-color: green;
 }
 
 /* Disadvantage button hover and active states */
-#bg3-hotbar-container .bg3-adv-container> :last-child:hover,
-#bg3-hotbar-container .bg3-adv-container[data-state="disBtn"][data-once="true"]> :last-child {
+#bg3-hotbar-container .bg3-adv-container> [data-key="disBtn"]:hover,
+#bg3-hotbar-container .bg3-adv-container[data-state="disBtn"][data-once="true"]> [data-key="disBtn"] {
     border-color: red;
 }
 
-#bg3-hotbar-container .bg3-adv-container[data-state="disBtn"][data-once="true"]> :last-child {
+#bg3-hotbar-container .bg3-adv-container[data-state="disBtn"][data-once="true"]> [data-key="disBtn"] {
     color: red;
 }
 
-#bg3-hotbar-container .bg3-adv-container[data-state="disBtn"][data-once="false"]> :last-child {
+#bg3-hotbar-container .bg3-adv-container[data-state="disBtn"][data-once="false"]> [data-key="disBtn"] {
     background-color: red;
 }
 
