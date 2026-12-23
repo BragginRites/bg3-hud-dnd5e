@@ -19,7 +19,7 @@ export class DnD5eAdvContainer extends BG3Component {
      * @returns {boolean}
      */
     get visible() {
-        return !!this.actor;
+        return !!this.actor && this.btnData.length > 0;
     }
 
     /**
@@ -29,8 +29,10 @@ export class DnD5eAdvContainer extends BG3Component {
     get btnData() {
         if (!this.actor) return [];
 
-        const buttons = [
-            {
+        const showAdvantage = game.settings.get(MODULE_ID, 'showAdvantageButtons');
+        const buttons = [];
+        if (showAdvantage) {
+            buttons.push({
                 type: 'div',
                 key: 'advBtn',
                 tooltip: () => game.i18n.localize(`${MODULE_ID}.Advantage.AdvTooltip`),
@@ -38,11 +40,11 @@ export class DnD5eAdvContainer extends BG3Component {
                 events: {
                     'mouseup': this.setState.bind(this),
                 }
-            }
-        ];
+            });
+        }
 
         // Insert Heroic Inspiration button in the middle for character type actors
-        if (this.actor.type === 'character') {
+        if (this.actor.type === 'character' && game.settings.get(MODULE_ID, 'showInspirationButton')) {
             const hasInspiration = !!this.actor.system.attributes.inspiration;
             buttons.push({
                 type: 'div',
@@ -59,7 +61,7 @@ export class DnD5eAdvContainer extends BG3Component {
             });
         }
 
-        buttons.push({
+        if (showAdvantage) buttons.push({
             type: 'div',
             key: 'disBtn',
             tooltip: () => game.i18n.localize(`${MODULE_ID}.Advantage.DisTooltip`),

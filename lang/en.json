@@ -79,7 +79,15 @@
           "Legend": "Midi-QoL"
         },
         "UnavailableHint": "Unavailable on Foundry 14 and D&D 5e 6. This HUD's Midi-QoL and CPR integration is not updated for those versions yet."
-      }
+      },
+      "HideHPControlsFromPlayers": "Hide Kill and Full Heal from players",
+      "HideHPControlsFromPlayersHint": "Players do not see the kill and full heal buttons on the portrait. You still do.",
+      "HideRestsFromPlayers": "Hide rest buttons from players",
+      "HideRestsFromPlayersHint": "Players do not see the short rest and long rest buttons on the HUD. You still do.",
+      "ShowAdvantageButtons": "Show Advantage / Disadvantage buttons",
+      "ShowAdvantageButtonsHint": "Turn off if you choose advantage in the roll window instead.",
+      "ShowInspirationButton": "Show Heroic Inspiration button",
+      "ShowInspirationButtonHint": "Shown for player characters, beside the advantage buttons."
     },
     "AutoPopulate": {
       "Groups": {

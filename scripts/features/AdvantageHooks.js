@@ -30,6 +30,7 @@ export function registerAdvantageHooks() {
     const handleRollAdvantage = async (rollConfig) => {
         // Ensure midi-qol integration is active and setting enabled
         if (!isMidiQolIntegrationActive()) return;
+        if (!game.settings.get('bg3-hud-dnd5e', 'showAdvantageButtons')) return;
 
         const rollingActor = advantageRollActor(rollConfig);
         const currentActor = ui.BG3HUD_APP?.currentActor;

@@ -244,6 +244,48 @@ export function registerSettings() {
     default: true
   });
 
+  // GM: keep the kill / full heal buttons off players' portraits
+  game.settings.register(MODULE_ID, 'hideHPControlsFromPlayers', {
+    name: `${MODULE_ID}.Settings.HideHPControlsFromPlayers`,
+    hint: `${MODULE_ID}.Settings.HideHPControlsFromPlayersHint`,
+    scope: 'world',
+    config: false,
+    type: Boolean,
+    default: false,
+    onChange: () => ui.BG3HUD_APP?.refresh()
+  });
+
+  // GM: keep the short / long rest buttons off players' HUDs
+  game.settings.register(MODULE_ID, 'hideRestsFromPlayers', {
+    name: `${MODULE_ID}.Settings.HideRestsFromPlayers`,
+    hint: `${MODULE_ID}.Settings.HideRestsFromPlayersHint`,
+    scope: 'world',
+    config: false,
+    type: Boolean,
+    default: false,
+    onChange: () => ui.BG3HUD_APP?.refresh()
+  });
+
+  game.settings.register(MODULE_ID, 'showAdvantageButtons', {
+    name: `${MODULE_ID}.Settings.ShowAdvantageButtons`,
+    hint: `${MODULE_ID}.Settings.ShowAdvantageButtonsHint`,
+    scope: 'client',
+    config: false,
+    type: Boolean,
+    default: true,
+    onChange: () => ui.BG3HUD_APP?.refresh()
+  });
+
+  game.settings.register(MODULE_ID, 'showInspirationButton', {
+    name: `${MODULE_ID}.Settings.ShowInspirationButton`,
+    hint: `${MODULE_ID}.Settings.ShowInspirationButtonHint`,
+    scope: 'client',
+    config: false,
+    type: Boolean,
+    default: true,
+    onChange: () => ui.BG3HUD_APP?.refresh()
+  });
+
   // Hide Death Saves UI
   game.settings.register(MODULE_ID, 'hideDeathSaves', {
     name: `${MODULE_ID}.Settings.HideDeathSaves`,
@@ -413,7 +455,7 @@ export function registerSettings() {
     moduleId: MODULE_ID,
     titleKey: `${MODULE_ID}.Settings.Display.MenuTitle`,
     sections: [
-      { legend: `${MODULE_ID}.Settings.Display.Legend`, keys: ['showItemNames', 'showItemUses', 'showHealthOverlay', 'defaultPortraitImageSource', 'showHPControls', 'hideDeathSaves'] }
+      { legend: `${MODULE_ID}.Settings.Display.Legend`, keys: ['showItemNames', 'showItemUses', 'showHealthOverlay', 'defaultPortraitImageSource', 'showHPControls', 'showAdvantageButtons', 'showInspirationButton', 'hideDeathSaves', 'hideHPControlsFromPlayers', 'hideRestsFromPlayers'] }
     ]
   });
 

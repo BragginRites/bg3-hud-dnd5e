@@ -99,7 +99,8 @@ export async function createDnD5ePortraitContainer() {
                 const hpControlsDiv = this.createElement('div', ['hp-controls']);
 
                 // Check if HP control buttons (kill/heal) should be shown
-                const showHPControlButtons = game.settings.get('bg3-hud-dnd5e', 'showHPControls') ?? true;
+                const showHPControlButtons = (game.settings.get('bg3-hud-dnd5e', 'showHPControls') ?? true)
+                    && (game.user.isGM || !game.settings.get('bg3-hud-dnd5e', 'hideHPControlsFromPlayers'));
 
                 // Death button (set HP and temp HP to 0) - only if setting enabled
                 if (showHPControlButtons) {

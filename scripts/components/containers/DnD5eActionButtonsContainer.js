@@ -5,6 +5,7 @@
  */
 export function getDnd5eRests({ actor } = {}) {
     if (!actor) return [];
+    if (!game.user.isGM && game.settings.get('bg3-hud-dnd5e', 'hideRestsFromPlayers')) return [];
 
     const restVisible = () => !game.combat?.started;
 

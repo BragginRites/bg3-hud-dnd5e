@@ -2,6 +2,14 @@
 
 Requires **bg3-hud-core 0.8.1**.
 
+### Added
+- **GM control**: Kill, Full Heal, and the rest buttons can each be hidden from players.
+- **Less on screen**: The Advantage/Disadvantage buttons and the Heroic Inspiration button can be turned off in Display Settings.
+
+### Fixed
+- **Route prefix**: The HUD loads on servers that use a route prefix or suffix.
+- **Wild shape and polymorph**: Needs core 0.8.1; the HUD now follows the new form and the revert.
+
 ### Changed
 - **Internal cleanup**: Lined up with bg3-hud-core's latest internal cleanup pass and added more automated tests. Passives, item sorting, CPR actions, and weapon sets all work exactly as before.
 
