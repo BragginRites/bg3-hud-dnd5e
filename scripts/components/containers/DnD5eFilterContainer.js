@@ -1,4 +1,4 @@
-import { FilterContainer } from '/modules/bg3-hud-core/scripts/components/containers/FilterContainer.js';
+import { FilterContainer } from '../../../../bg3-hud-core/scripts/components/containers/FilterContainer.js';
 import { normalizeApothecarySlots } from '../../compatibility/scgd-apothecary.js';
 import { readThirdPartyAutomationUnsupported } from '../../utils/thirdPartyCompat.js';
 
@@ -294,7 +294,7 @@ export class DnD5eFilterContainer extends FilterContainer {
 
     /**
      * Align a filter's used state with the desired value
-     * @param {import('/modules/bg3-hud-core/scripts/components/buttons/FilterButton.js').FilterButton|null} filterButton
+     * @param {import('../../../../bg3-hud-core/scripts/components/buttons/FilterButton.js').FilterButton|null} filterButton
      * @param {boolean} isUsed
      * @private
      */

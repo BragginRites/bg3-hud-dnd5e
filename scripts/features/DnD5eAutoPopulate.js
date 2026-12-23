@@ -1,4 +1,4 @@
-import { AutoPopulateFramework } from '/modules/bg3-hud-core/scripts/features/AutoPopulateFramework.js';
+import { AutoPopulateFramework } from '../../../bg3-hud-core/scripts/features/AutoPopulateFramework.js';
 import { shouldExcludeGenericActionFromHotbarAutoAdd } from '../constants/cprBlockedHotbarActions.js';
 import { getActivitiesArray } from './ItemClassification.js';
 

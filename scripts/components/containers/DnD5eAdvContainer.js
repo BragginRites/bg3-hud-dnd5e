@@ -1,4 +1,4 @@
-import { BG3Component } from '/modules/bg3-hud-core/scripts/components/BG3Component.js';
+import { BG3Component } from '../../../../bg3-hud-core/scripts/components/BG3Component.js';
 import { getAdvantageState, setAdvantageState, clearAdvantageState, isMidiQolIntegrationActive } from '../../features/AdvantageState.js';
 
 const MODULE_ID = 'bg3-hud-dnd5e';

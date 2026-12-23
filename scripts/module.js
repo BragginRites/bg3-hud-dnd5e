@@ -6,7 +6,7 @@
 import { createDnD5ePortraitContainer } from './components/containers/DnD5ePortraitContainer.js';
 import { createDnD5ePassivesContainer } from './components/containers/DnD5ePassivesContainer.js';
 import { getDnd5eRests } from './components/containers/DnD5eActionButtonsContainer.js';
-import { ActiveEffectsContainer } from '/modules/bg3-hud-core/scripts/components/containers/ActiveEffectsContainer.js';
+import { ActiveEffectsContainer } from '../../bg3-hud-core/scripts/components/containers/ActiveEffectsContainer.js';
 import { DnD5eFilterContainer } from './components/containers/DnD5eFilterContainer.js';
 import { createDnD5eWeaponSetContainer } from './components/containers/DnD5eWeaponSetContainer.js';
 import { DnD5eInfoContainer } from './components/containers/DnD5eInfoContainer.js';
@@ -24,7 +24,7 @@ import {
     isExcludedCPRAutoPopulateActionName,
     shouldExcludeGenericActionFromHotbarAutoAdd
 } from './constants/cprBlockedHotbarActions.js';
-import { createLogger } from '/modules/bg3-hud-core/scripts/utils/logger.js';
+import { createLogger } from '../../bg3-hud-core/scripts/utils/logger.js';
 import { resolveDnd5eNotice } from './notice/resolveNotice.js';
 import { useItem, useActivity } from './features/ItemUseWorkflow.js';
 import { computeSpellDepletion, resolveHotbarMembershipOnItemUpdate as resolveSpellHotbarMembership } from './features/SpellDepletion.js';

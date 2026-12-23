@@ -1,8 +1,8 @@
-import { createLogger } from '/modules/bg3-hud-core/scripts/utils/logger.js';
+import { createLogger } from '../../../../bg3-hud-core/scripts/utils/logger.js';
 import { getActivitiesArray } from '../../features/ItemClassification.js';
 
 // Import showSelectionDialog from core utilities
-const { showSelectionDialog } = await import('/modules/bg3-hud-core/scripts/utils/dialogs.js');
+const { showSelectionDialog } = await import('../../../../bg3-hud-core/scripts/utils/dialogs.js');
 
 const log = createLogger('bg3-hud-dnd5e');
 
@@ -14,7 +14,7 @@ const MODULE_ID = 'bg3-hud-dnd5e';
  */
 export async function createDnD5ePassivesContainer() {
     // Import core PassivesContainer dynamically
-    const { PassivesContainer } = await import('/modules/bg3-hud-core/scripts/components/containers/PassivesContainer.js');
+    const { PassivesContainer } = await import('../../../../bg3-hud-core/scripts/components/containers/PassivesContainer.js');
 
     /**
      * D&D 5e Passives Container

@@ -1,6 +1,3 @@
-// Relative, not the usual `/modules/bg3-hud-core/...` form: this file is
-// Foundry-free and unit-tested directly under `node --test`, and that
-// absolute form only resolves inside a live Foundry runtime.
 import { hasOwn, itemList } from '../../../bg3-hud-core/scripts/notice/resolveNotice.js';
 
 const MODULE_ID = 'bg3-hud-dnd5e';

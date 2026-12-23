@@ -3,7 +3,7 @@
  * Provides methods for identifying containers, extracting their contents, and saving changes
  */
 
-import { createLogger } from '/modules/bg3-hud-core/scripts/utils/logger.js';
+import { createLogger } from '../../../../bg3-hud-core/scripts/utils/logger.js';
 
 const log = createLogger('bg3-hud-dnd5e');
 

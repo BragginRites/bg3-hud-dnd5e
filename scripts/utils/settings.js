@@ -1,4 +1,4 @@
-import { createSettingsSubmenu } from '/modules/bg3-hud-core/scripts/api/SettingsSubmenu.js';
+import { createSettingsSubmenu } from '../../../bg3-hud-core/scripts/api/SettingsSubmenu.js';
 import { getCPRConfig } from '../constants/cprBlockedHotbarActions.js';
 import { readDnd5eAtLeast, readThirdPartyAutomationUnsupported } from './thirdPartyCompat.js';
 
@@ -45,7 +45,7 @@ const openAutoPopulateConfiguration = async () => {
   }
 
   const { showAutoPopulateConfigDialog } = await import(
-    '/modules/bg3-hud-core/scripts/utils/dialogs.js'
+    '../../../bg3-hud-core/scripts/utils/dialogs.js'
   );
 
   // Define toggle options for the dialog
@@ -89,7 +89,7 @@ const openCPRActionsSelection = async () => {
 
   // Import showSelectionDialog from core
   const { showSelectionDialog } = await import(
-    '/modules/bg3-hud-core/scripts/utils/dialogs.js'
+    '../../../bg3-hud-core/scripts/utils/dialogs.js'
   );
 
   // Get CPR config to determine which compendium and settings key to use

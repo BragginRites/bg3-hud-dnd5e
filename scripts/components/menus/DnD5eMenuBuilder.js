@@ -1,5 +1,5 @@
-import { MenuBuilder } from '/modules/bg3-hud-core/scripts/components/ui/MenuBuilder.js';
-import { resolveUseTokenImage } from '/modules/bg3-hud-core/scripts/utils/portraitImage.js';
+import { MenuBuilder } from '../../../../bg3-hud-core/scripts/components/ui/MenuBuilder.js';
+import { resolveUseTokenImage } from '../../../../bg3-hud-core/scripts/utils/portraitImage.js';
 
 const MODULE_ID = 'bg3-hud-dnd5e';
 

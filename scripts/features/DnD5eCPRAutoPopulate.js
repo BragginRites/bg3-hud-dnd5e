@@ -3,11 +3,11 @@
  * Handles auto-population of CPR (Chris's Premades) actions to the quick access container
  */
 
-import { createLogger } from '/modules/bg3-hud-core/scripts/utils/logger.js';
+import { createLogger } from '../../../bg3-hud-core/scripts/utils/logger.js';
 import { getCPRConfig } from '../constants/cprBlockedHotbarActions.js';
 import { readThirdPartyAutomationUnsupported } from '../utils/thirdPartyCompat.js';
 import { ensureCompendiumItemOnActor } from '../utils/ensureCompendiumItemOnActor.js';
-import { alreadyOnUseGrids, occupy, parkMapFromState, writeParkMap } from '/modules/bg3-hud-core/scripts/occupancy/occupancy.js';
+import { alreadyOnUseGrids, occupy, parkMapFromState, writeParkMap } from '../../../bg3-hud-core/scripts/occupancy/occupancy.js';
 
 const log = createLogger('bg3-hud-dnd5e');
 
@@ -103,7 +103,7 @@ export class DnD5eCPRAutoPopulate {
             // Use provided persistence manager or create a new one
             let tempPersistence = providedPersistence;
             if (!tempPersistence) {
-                const { PersistenceManager } = await import('/modules/bg3-hud-core/scripts/managers/PersistenceManager.js');
+                const { PersistenceManager } = await import('../../../bg3-hud-core/scripts/managers/PersistenceManager.js');
                 tempPersistence = PersistenceManager.forActor(actor);
             } else {
                 tempPersistence.setToken(actor);

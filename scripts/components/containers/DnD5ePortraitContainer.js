@@ -3,15 +3,15 @@
  * This will be dynamically created to extend the core PortraitContainer
  * when the module loads and core is available
  */
-import { createLogger } from '/modules/bg3-hud-core/scripts/utils/logger.js';
-import { resolveUseTokenImage } from '/modules/bg3-hud-core/scripts/utils/portraitImage.js';
+import { createLogger } from '../../../../bg3-hud-core/scripts/utils/logger.js';
+import { resolveUseTokenImage } from '../../../../bg3-hud-core/scripts/utils/portraitImage.js';
 
 const log = createLogger('bg3-hud-dnd5e');
 
 export async function createDnD5ePortraitContainer() {
     // Import core components dynamically
-    const { PortraitContainer } = await import('/modules/bg3-hud-core/scripts/components/containers/PortraitContainer.js');
-    const BG3ComponentModule = await import('/modules/bg3-hud-core/scripts/components/BG3Component.js');
+    const { PortraitContainer } = await import('../../../../bg3-hud-core/scripts/components/containers/PortraitContainer.js');
+    const BG3ComponentModule = await import('../../../../bg3-hud-core/scripts/components/BG3Component.js');
     const BG3Component = BG3ComponentModule.BG3Component;
 
     /**

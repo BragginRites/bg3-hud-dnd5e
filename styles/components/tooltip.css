@@ -117,11 +117,11 @@
     background: transparent no-repeat center / contain;
 }
 
-.bg3-tooltip .bg3-tt-price i.currency.pp { background-image: url("/systems/dnd5e/icons/currency/platinum.webp"); }
-.bg3-tooltip .bg3-tt-price i.currency.gp { background-image: url("/systems/dnd5e/icons/currency/gold.webp"); }
-.bg3-tooltip .bg3-tt-price i.currency.ep { background-image: url("/systems/dnd5e/icons/currency/electrum.webp"); }
-.bg3-tooltip .bg3-tt-price i.currency.sp { background-image: url("/systems/dnd5e/icons/currency/silver.webp"); }
-.bg3-tooltip .bg3-tt-price i.currency.cp { background-image: url("/systems/dnd5e/icons/currency/copper.webp"); }
+.bg3-tooltip .bg3-tt-price i.currency.pp { background-image: url("../../../../systems/dnd5e/icons/currency/platinum.webp"); }
+.bg3-tooltip .bg3-tt-price i.currency.gp { background-image: url("../../../../systems/dnd5e/icons/currency/gold.webp"); }
+.bg3-tooltip .bg3-tt-price i.currency.ep { background-image: url("../../../../systems/dnd5e/icons/currency/electrum.webp"); }
+.bg3-tooltip .bg3-tt-price i.currency.sp { background-image: url("../../../../systems/dnd5e/icons/currency/silver.webp"); }
+.bg3-tooltip .bg3-tt-price i.currency.cp { background-image: url("../../../../systems/dnd5e/icons/currency/copper.webp"); }
 
 .bg3-tooltip .bg3-tt-stats {
     list-style: none;

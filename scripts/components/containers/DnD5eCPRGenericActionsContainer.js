@@ -5,8 +5,8 @@
  * Only visible when CPR module is active and setting is enabled
  */
 
-import { BG3Component } from '/modules/bg3-hud-core/scripts/components/BG3Component.js';
-import { createLogger } from '/modules/bg3-hud-core/scripts/utils/logger.js';
+import { BG3Component } from '../../../../bg3-hud-core/scripts/components/BG3Component.js';
+import { createLogger } from '../../../../bg3-hud-core/scripts/utils/logger.js';
 import { getCPRGenericActionsUUID } from '../../constants/cprBlockedHotbarActions.js';
 import { readThirdPartyAutomationUnsupported } from '../../utils/thirdPartyCompat.js';
 import { ensureCompendiumItemOnActor } from '../../utils/ensureCompendiumItemOnActor.js';

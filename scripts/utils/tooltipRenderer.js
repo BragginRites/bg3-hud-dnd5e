@@ -3,7 +3,7 @@
  * Handles rendering tooltips for items, activities, and macros
  */
 
-import { createLogger } from '/modules/bg3-hud-core/scripts/utils/logger.js';
+import { createLogger } from '../../../bg3-hud-core/scripts/utils/logger.js';
 
 const log = createLogger('bg3-hud-dnd5e');
 
