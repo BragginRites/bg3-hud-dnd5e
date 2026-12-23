@@ -79,7 +79,15 @@
           "Legend": "Midi-QoL"
         },
         "UnavailableHint": "Indisponível no Foundry 14 e no D&D 5e 6. A integração deste HUD com Midi-QoL e CPR ainda não foi atualizada para essas versões."
-      }
+      },
+      "HideHPControlsFromPlayers": "Ocultar Matar e Cura Total dos jogadores",
+      "HideHPControlsFromPlayersHint": "Os jogadores não veem os botões de matar e de cura total no retrato. Você continua vendo.",
+      "HideRestsFromPlayers": "Ocultar botões de descanso dos jogadores",
+      "HideRestsFromPlayersHint": "Os jogadores não veem os botões de descanso curto e descanso longo na HUD. Você continua vendo.",
+      "ShowAdvantageButtons": "Mostrar botões de Vantagem / Desvantagem",
+      "ShowAdvantageButtonsHint": "Desative se você prefere escolher a vantagem na janela de rolagem.",
+      "ShowInspirationButton": "Mostrar botão de Inspiração Heroica",
+      "ShowInspirationButtonHint": "Exibido para personagens de jogador, junto aos botões de vantagem."
     },
     "AutoPopulate": {
       "Groups": {
